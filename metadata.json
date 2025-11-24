@@ -1,0 +1,5 @@
+{
+  "name": "Chicken Gold Miner",
+  "description": "A mobile-optimized Gold Miner game where you play as a chicken! Catch gold, avoid rocks, and beat the clock.",
+  "requestFramePermissions": []
+}
